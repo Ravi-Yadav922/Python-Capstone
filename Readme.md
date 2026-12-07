@@ -90,8 +90,3 @@ When `main.py` runs, choose from the following 6 options:
 - **Data Visualization:** Bar plots, multi-series line charts, and histograms using `matplotlib.pyplot`.
 
 ---
-
-## Author
-
-- **Name:** [Your Name]
-- **Roll No. / Batch:** [Your Roll Number / Section]
